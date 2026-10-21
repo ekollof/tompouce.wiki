@@ -75,4 +75,14 @@ are capped at 2 MiB / 8,192 references; the stored index stays schema
 versioned (currently 2) so older builds ignore newer stores rather than
 misreading them.
 
+### GitHub banks for offline use
+
+Typing `github:user/repo[/branch][/path]` (or `--github`) in the import box
+fetches that repo's `strudel.json` plus every referenced file over HTTPS and
+stores the bank exactly like a local manifest import, for offline playback.
+Only `raw.githubusercontent.com` is ever contacted (HTTPS, pinned-host
+redirects, 45 s timeout); specs mirror the web `samples('github:…')` form
+with the same user/repo defaults. A local folder literally named `github:*`
+is unreachable through folder import; rename it.
+
 See the [native audio reference](https://github.com/ekollof/tompouce/blob/master/docs/javascript.md) for sample-map syntax, cache bounds, supported effects and decoder behavior.
