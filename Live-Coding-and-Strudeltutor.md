@@ -23,6 +23,11 @@ F5 evaluates; it does not save the named project file. A failed evaluation retai
 
 In vi normal mode, `:` opens local commands, including `:w`, `:e`, `:q`, `:help`, `:tutor` and `:set wrap`. Tab completes commands, settings and JSON paths. Unsaved-change guards protect commands such as `:e` and `:q`; use `!` only when you intend to discard edits. No shell commands run through this prompt.
 
+## Reusable setup
+
+For reusable helpers shared across songs, see [Prebake setup files](Prebakes.md).
+That guide covers automatic startup setup and the optional Switch Angel starter.
+
 ## Work through the tutorial
 
 F2 `/tutor` opens a working copy of the 22 bundled lessons. In vi normal mode, `:tutor` does the same. The copy lives at `$XDG_CONFIG_HOME/tompouce/strudeltutor.json`, normally `~/.config/tompouce/strudeltutor.json`.
