@@ -24,9 +24,22 @@ await loadPrebake('switchangel.strudel')
 note("c3 e3 g3").s('sawtooth').acidenv(.4).gain(.5)
 ```
 
-The native profile reports and skips the starter's browser volume-slider
-creation. Its quadratic gain curve is active: `.gain(.5)` becomes `.25`
+The starter's browser Volume widget maps to **F4 Volume**, a native slider for
+Tompouce's final stereo output. Drag the bar, use the wheel over its row, or
+click it and use Left/Right or Ctrl+Left/Right for 1% steps. Escape returns
+focus to the editor. F2 `/volume .5` halves the output, `/volume 0` mutes,
+`/volume 1` restores unity, and `/volume` reports the current value.
+
+Output volume changes held notes, Csound and effect tails on the next audio
+block across PipeWire, PulseAudio, JACK and ALSA. It does not edit source or
+reevaluate music. The level starts at unity and survives evaluations and song
+changes until the process exits. Loading the starter keeps the current level;
+the F4 control is also available without a prebake. Other custom browser
+`UISlider` callbacks remain unsupported.
+
+Its quadratic gain curve is active: `.gain(.5)` becomes `.25`
 before velocity is applied. Enabling it can change levels in existing songs.
+The final output Volume control is linear and downstream of this curve.
 
 Maintained comparisons cover `acidenv`, `trancegate`, `tgate`, `rlpf`/`rhpf`,
 `octave`, `sc`/`setScale` and `DX`. Other helpers may require unavailable
