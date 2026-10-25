@@ -42,7 +42,8 @@ Its quadratic gain curve is active: `.gain(.5)` becomes `.25`
 before velocity is applied. Enabling it can change levels in existing songs.
 The final output Volume control is linear and downstream of this curve.
 
-Maintained comparisons cover 71 setup/helper/API cases, including cueing,
+Maintained comparisons cover 81 setup/helper/API cases, including branch
+solo/identity/transforms, cueing,
 arrangements, orbit mute/solo, parameter locks, scale/arpeggio helpers, sample
 timing, text-to-synth, linear glide and seeded humanize/glitch controls.
 Native UTF-8 `TextEncoder` and the web's `getFrequencyFromValue` helper are
