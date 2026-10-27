@@ -2,6 +2,11 @@
 
 ## Build and test
 
+The Node live-control reference runs without native signal hooks and retains
+the pinned JavaScript signal path. Historical event fixtures stay unchanged;
+the two known `Random bells` legato-note differences have exact current-REPL
+assertions and an independent live-web gate in `scripts/controls-reference-qa.mjs`.
+
 The project uses C11, CMake 3.20+ and Ninja. From a complete checkout:
 
 ```sh
