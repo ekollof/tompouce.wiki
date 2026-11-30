@@ -40,8 +40,8 @@ finished. Working today:
 - the Bakery front door and guides.
 
 Still being built: editor UI integration for shared documents,
-awareness/snapshot compaction, clock synchronization, the web invitation pages,
-and the Flok bridge. The full design
+awareness/snapshot compaction, clock synchronization, the web invitation
+pages, and the Flok bridge. The full design
 brief is [`docs/multiplayer.md`](https://github.com/ekollof/tompouce/blob/master/docs/multiplayer.md);
 `TODO.md` in the repo tracks what is actively being worked on.
 
